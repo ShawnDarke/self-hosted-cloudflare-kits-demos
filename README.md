@@ -20,25 +20,26 @@ This repository holds the **public architecture notes, the live demo links, and 
 
 | # | Kit | Live demo | Source kit | Hosted SaaS it replaces |
 |---|---|---|---|---|
-| 01 | Embeddable Calculator Site Kit | [blackai-calc-demo.pages.dev](https://blackai-calc-demo.pages.dev) | [Gumroad](https://blackaistudio.gumroad.com/l/embeddable-calculator-site-kit) | Calconic (Light $6/mo) |
-| 02 | Testimonial Wall & Collector Kit | [blackai-testimonials-demo.pages.dev](https://blackai-testimonials-demo.pages.dev) | [Gumroad](https://blackaistudio.gumroad.com/l/testimonial-wall-collector-kit) | Senja (Starter $29/mo) |
-| 03 | Public Changelog, Roadmap & Feature Voting Kit | [blackai-changelog-demo.pages.dev](https://blackai-changelog-demo.pages.dev) | [Gumroad](https://blackaistudio.gumroad.com/l/changelog-roadmap-voting-kit) | Canny (Pro $79/mo, billed yearly) |
-| 04 | Self-Hosted Waitlist & Referral Queue Kit | [blackai-waitlist-demo.pages.dev](https://blackai-waitlist-demo.pages.dev) | [Gumroad](https://blackaistudio.gumroad.com/l/waitlist-referral-queue-kit) | LaunchList (Collect $19/mo) |
-| 05 | Self-Hosted Status Page & Uptime Monitor Kit | [blackai-status-demo.pages.dev](https://blackai-status-demo.pages.dev) | [Gumroad](https://blackaistudio.gumroad.com/l/self-hosted-status-page-uptime-monitor-kit) | Instatus (Pro $20/mo) / Statuspage (Hobby $29/month) |
-| 06 | Self-Hosted Short Links, Link-in-Bio & UTM Analytics Kit | [blackai-shortlinks-demo.pages.dev](https://blackai-shortlinks-demo.pages.dev) | [Gumroad](https://blackaistudio.gumroad.com/l/short-links-utm-analytics-kit) | Dub.co (Pro $24/mo) / Bitly ($29/mo) |
+| 01 | Embeddable Calculator Site Kit | [blackai-calc-demo.pages.dev](https://blackai-calc-demo.pages.dev) | [Gumroad](https://blackaistudio.gumroad.com/l/embeddable-calculator-site-kit/LAUNCH20) | Calconic (Light $6/mo) |
+| 02 | Testimonial Wall & Collector Kit | [blackai-testimonials-demo.pages.dev](https://blackai-testimonials-demo.pages.dev) | [Gumroad](https://blackaistudio.gumroad.com/l/testimonial-wall-collector-kit/LAUNCH20) | Senja (Starter $29/mo) |
+| 03 | Public Changelog, Roadmap & Feature Voting Kit | [blackai-changelog-demo.pages.dev](https://blackai-changelog-demo.pages.dev) | [Gumroad](https://blackaistudio.gumroad.com/l/changelog-roadmap-voting-kit/LAUNCH20) | Canny (Pro $79/mo, billed yearly) |
+| 04 | Self-Hosted Waitlist & Referral Queue Kit | [blackai-waitlist-demo.pages.dev](https://blackai-waitlist-demo.pages.dev) | [Gumroad](https://blackaistudio.gumroad.com/l/waitlist-referral-queue-kit/LAUNCH20) | LaunchList (Collect $19/mo) |
+| 05 | Self-Hosted Status Page & Uptime Monitor Kit | [blackai-status-demo.pages.dev](https://blackai-status-demo.pages.dev) | [Gumroad](https://blackaistudio.gumroad.com/l/self-hosted-status-page-uptime-monitor-kit/LAUNCH20) | Instatus (Pro $20/mo) / Statuspage (Hobby $29/month) |
+| 06 | Self-Hosted Short Links, Link-in-Bio & UTM Analytics Kit | [blackai-shortlinks-demo.pages.dev](https://blackai-shortlinks-demo.pages.dev) | [Gumroad](https://blackaistudio.gumroad.com/l/short-links-utm-analytics-kit/LAUNCH20) | Dub.co (Pro $24/mo) / Bitly ($29/mo) |
 
 SaaS prices are the paid entry tiers checked on each vendor's pricing page on Dec 28, 2026. Most of these tools also have free tiers with limits.
 
 ### Pricing
 
-| License | Price | What it covers |
-|---|---|---|
-| Solo Builder License | $39 per kit, one-time | Personal projects and your own single-company products, unlimited domains you own |
-| Agency / Unlimited Client License | $79 per kit, one-time | Everything in Solo, plus unlimited client deployments and white-label delivery |
-| [Self-Hosted Founder Stack — 6-Kit Bundle](https://blackaistudio.gumroad.com/l/self-hosted-founder-stack-bundle) | $99 launch price | All 6 kits, 01–06 ($234 bought separately, save $135) |
-| [All-Access Pass v1.4](https://blackaistudio.gumroad.com/l/all-access-bundle) | $179 | All 6 self-hosted kits, including Kit 06 Short Links, plus 12 founder & agent kits (18 kits) |
+| License | List price | With `LAUNCH20` (20% off) | What it covers |
+|---|---|---|---|
+| Solo Builder License | $39 per kit, one-time | $31.20 per kit | Personal projects and your own single-company products, unlimited domains you own |
+| Agency / Unlimited Client License | $79 per kit, one-time | $63.20 per kit | Everything in Solo, plus unlimited client deployments and white-label delivery for that one kit |
+| [Self-Hosted Founder Stack — 6-Kit Solo Bundle](https://blackaistudio.gumroad.com/l/self-hosted-founder-stack-bundle/LAUNCH20) | $99 launch price | $79.20 | All 6 kits, 01–06 ($234 bought separately, save $135). Solo: your own and single-company projects |
+| [Self-Hosted Founder Stack — 6-Kit Agency / Unlimited Client License](https://blackaistudio.gumroad.com/l/self-hosted-founder-stack-bundle/LAUNCH20) | $199 | $159.20 | All 6 kits for unlimited paying-client deployments and white-label delivery ($474 bought separately, save $275), including `CLIENT-HANDOFF-CHECKLIST.md`. Choose **Agency / Unlimited Client License** at checkout |
+| [All-Access Pass v1.4.1](https://blackaistudio.gumroad.com/l/all-access-bundle/LAUNCH20) | $179 | $143.20 | All 6 self-hosted kits, including Kit 06 Short Links, plus 12 founder & agent kits (18 kits). Solo license: personal and single-company use; client projects need the $199 Founder Stack Agency license |
 
-Promo code `LAUNCH20` gives 20% off at checkout. Neither license allows reselling or redistributing the raw source.
+The Gumroad links in this README open checkout with promo code `LAUNCH20` already applied (20% off). If the discount does not show, enter `LAUNCH20` manually in the discount field. Neither license allows reselling or redistributing the raw source.
 
 ## Architecture at a glance
 
@@ -77,6 +78,92 @@ Fair question. Claude Code or Cursor can produce a working changelog or waitlist
 5. **Setup that doesn't depend on reading the whole codebase.** Every kit has a 3-step START-HERE guide (preview, rebrand in one config file, deploy) and 3 bundled Claude Code Skills for rebranding, adding content and deploying.
 
 Bugs found and fixed while auditing the kits, as examples of what "works on my machine" misses: a voter hash that differed between the first visit and later visits, so un-voting silently failed; a malformed `Cookie` header that threw and returned a 500; iframe resize collisions when two widgets share a page; and an unmasked email on the public waitlist status endpoint.
+
+## Preview the deliverable before you buy
+
+Digital downloads are final sale, so here is a read-only look at what a kit ZIP actually contains. Only file names, the brand config values and checklist headings are shown; no application source or backend code is included.
+
+**Folder structure — Kit 02 Testimonial Wall & Collector Kit (v1.0.1)**
+
+```text
+testimonial-wall-collector-kit/
+├── START-HERE.md                 # 3-step guide: preview, rebrand, deploy
+├── INSTALL-WITH-CLAUDE.md        # same setup, driven by Claude Code
+├── README.md
+├── LICENSE.txt
+├── .claude/
+│   └── skills/
+│       ├── deploy-cloudflare/SKILL.md
+│       ├── import-testimonials/SKILL.md
+│       └── rebrand-wall/SKILL.md
+├── index.html                    # page title, description, favicon
+├── package.json
+├── schema.sql                    # D1 tables for reviews
+├── wrangler.jsonc                # Pages project + D1 binding
+├── vite.config.ts
+├── tsconfig.json, tsconfig.app.json, tsconfig.node.json, tsconfig.functions.json
+├── .dev.vars.example             # local ADMIN_TOKEN placeholder
+├── .gitignore
+├── public/
+│   └── _redirects
+├── functions/
+│   └── api/
+│       ├── admin.ts              # admin API (moderation)
+│       └── testimonials.ts       # public reviews API
+└── src/
+    ├── main.tsx
+    ├── App.tsx
+    ├── config/
+    │   └── site.ts               # the one file you edit to rebrand
+    ├── data/
+    │   └── testimonials.json     # sample reviews (Mode A)
+    ├── components/
+    │   ├── Header.tsx
+    │   ├── StarRating.tsx
+    │   └── TestimonialCard.tsx
+    ├── lib/
+    │   ├── api.ts
+    │   ├── csv.ts
+    │   ├── embed.ts
+    │   └── types.ts
+    ├── pages/
+    │   ├── WallPage.tsx
+    │   ├── CollectPage.tsx
+    │   ├── AdminPage.tsx
+    │   ├── EmbedPage.tsx
+    │   └── EmbedBuilderPage.tsx
+    └── styles/
+        └── app.css
+```
+
+**Rebranding is one config file — `src/config/site.ts`, before and after (excerpt)**
+
+```diff
+ export const siteConfig: SiteConfig = {
+-  brandName: "Craftline",
+-  brandMonogram: "CL",
+-  domain: "https://reviews.example.com",
+-  dataMode: "static",
+-  headline: "Loved by builders who ship every week.",
++  brandName: "Your Client Co.",
++  brandMonogram: "YC",
++  domain: "https://reviews.yourclient.com",
++  dataMode: "d1",
++  headline: "What our customers say about us.",
+   // palette, tags and embed defaults continue below
+ };
+```
+
+**Agency handoff checklist — `CLIENT-HANDOFF-CHECKLIST.md` headings (Founder Stack Agency license)**
+
+```text
+CLIENT HANDOFF CHECKLIST — Agency White-Label Delivery (6-Kit Founder Stack)
+  Per-kit table: project folder, D1 database / binding, public Mode B check, admin, embed
+  1 · Pre-handoff: brand & config swap
+  2 · Cloudflare setup on the client's account
+  3 · Security & live smoke test
+  4 · Client handoff packet (copy & fill)
+```
 
 ## Illustrative embed snippet
 
