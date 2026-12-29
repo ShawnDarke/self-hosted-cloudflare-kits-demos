@@ -81,7 +81,7 @@ Bugs found and fixed while auditing the kits, as examples of what "works on my m
 
 ## Preview the deliverable before you buy
 
-Digital downloads are final sale, so here is a read-only look at what a kit ZIP actually contains. Only file names, the brand config values and checklist headings are shown; no application source or backend code is included.
+Digital downloads are final sale, with one exception: the 14-Day Cloudflare Deploy Guarantee. Follow `START-HERE.md`. If you still cannot deploy Mode B on Cloudflare Pages + D1, email business@hongzhaotech.com within 14 days and we will fix it or refund you. Here is a read-only look at what a kit ZIP actually contains. Only file names, the brand config values and checklist headings are shown; no application source or backend code is included.
 
 **Folder structure — Kit 02 Testimonial Wall & Collector Kit (v1.0.1)**
 
@@ -178,9 +178,17 @@ CLIENT HANDOFF CHECKLIST — Agency White-Label Delivery (6-Kit Founder Stack)
 | `examples/mode-a-embed.html` | Minimal illustrative iframe embed of a public demo |
 | `LICENSE` | MIT, applies to the documentation and example in this repo only |
 
+**Free starter and live Mode B proof**
+
+- Free Cloudflare Pages + D1 starter ($0+): https://blackaistudio.gumroad.com/l/qghqe
+- Live Mode B proof recording: https://blackai-kits-hub.pages.dev/#mode-b-proof
+- Live Mode B site: https://blackai-modeb-proof.pages.dev/
+
 ## Links
 
 - Live Demo Hub: https://blackai-kits-hub.pages.dev
+- Live Mode B proof: https://blackai-modeb-proof.pages.dev/
+- Free starter: https://blackaistudio.gumroad.com/l/qghqe
 - Store: https://blackaistudio.gumroad.com
 - Support: business@hongzhaotech.com
 
